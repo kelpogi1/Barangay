@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barangay Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Sticky navigation bar -->
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Barangay Website home">
+        <span class="brand-seal">B</span>
+        <span>
+          <strong>Barangay Website</strong>
+          <small>Emergency & Public Info</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#hotlines">Emergency Hotlines</a></li>
+        <li><a href="#announcements">Announcements</a></li>
+        <li><a href="#updates">Disaster Updates</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero section -->
+    <section id="home" class="hero section">
+      <div class="hero-content fade-in">
+        <p class="eyebrow">Barangay Public Service Portal</p>
+        <h1>Barangay Website</h1>
+        <p class="hero-subtitle">Keeping residents informed, prepared, and safe through fast emergency reporting, verified announcements, and timely disaster updates.</p>
+        <div class="hero-actions">
+          <button class="btn btn-emergency" id="openEmergencyModal" type="button">Report Emergency</button>
+          <a class="btn btn-outline" href="#hotlines">View Hotlines</a>
+        </div>
+      </div>
+
+      <div class="hero-panel fade-in" aria-label="Emergency status summary">
+        <div class="status-card urgent">
+          <span class="icon" aria-hidden="true">!</span>
+          <div>
+            <strong>Emergency Ready</strong>
+            <p>Hotlines and response teams available 24/7.</p>
+          </div>
+        </div>
+        <div class="mini-grid">
+          <div>
+            <span class="stat">4</span>
+            <small>Primary Hotlines</small>
+          </div>
+          <div>
+            <span class="stat">24/7</span>
+            <small>Emergency Desk</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Emergency hotline cards -->
+    <section id="hotlines" class="section">
+      <div class="section-heading fade-in">
+        <p class="eyebrow">Fast Response</p>
+        <h2>Emergency Hotlines</h2>
+        <p>Save these numbers and call the correct office for urgent assistance.</p>
+      </div>
+
+      <div class="card-grid">
+        <article class="info-card hotline-card fade-in">
+          <span class="card-icon police" aria-hidden="true">P</span>
+          <h3>Police</h3>
+          <p>Peace and order, incidents, and safety concerns.</p>
+          <a href="tel:117">117</a>
+        </article>
+
+        <article class="info-card hotline-card fade-in">
+          <span class="card-icon fire" aria-hidden="true">F</span>
+          <h3>Fire Station</h3>
+          <p>Fire reports, rescue, and hazardous situations.</p>
+          <a href="tel:160">160</a>
+        </article>
+
+        <article class="info-card hotline-card fade-in">
+          <span class="card-icon ambulance" aria-hidden="true">A</span>
+          <h3>Ambulance</h3>
+          <p>Medical emergencies and transport assistance.</p>
+          <a href="tel:911">911</a>
+        </article>
+
+        <article class="info-card hotline-card fade-in">
+          <span class="card-icon barangay" aria-hidden="true">B</span>
+          <h3>Barangay Office</h3>
+          <p>Barangay concerns, coordination, and local reports.</p>
+          <a href="tel:09123456789">0912 345 6789</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Announcements section -->
+    <section id="announcements" class="section section-light">
+      <div class="section-heading fade-in">
+        <p class="eyebrow">Official Notices</p>
+        <h2>Latest Barangay Announcements</h2>
+        <p>Verified community updates from the barangay office.</p>
+      </div>
+
+      <div class="announcement-list">
+        <article class="announcement-item fade-in">
+          <time datetime="2026-05-10">May 10, 2026</time>
+          <div>
+            <h3>Community Clean-Up Drive</h3>
+            <p>Residents are invited to join the clean-up activity at the covered court starting 7:00 AM.</p>
+          </div>
+        </article>
+
+        <article class="announcement-item fade-in">
+          <time datetime="2026-05-15">May 15, 2026</time>
+          <div>
+            <h3>Free Vaccination Program</h3>
+            <p>Health workers will conduct free vaccination services at the barangay health center.</p>
+          </div>
+        </article>
+
+        <article class="announcement-item fade-in">
+          <time datetime="2026-05-20">May 20, 2026</time>
+          <div>
+            <h3>Curfew Reminder</h3>
+            <p>Minors are reminded to observe the barangay curfew from 10:00 PM to 4:00 AM.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Disaster updates section -->
+    <section id="updates" class="section">
+      <div class="section-heading fade-in">
+        <p class="eyebrow">Preparedness Alerts</p>
+        <h2>Disaster Updates</h2>
+        <p>Monitor current reminders and safety advisories for the community.</p>
+      </div>
+
+      <div class="card-grid alert-grid">
+        <article class="info-card alert-card flood fade-in">
+          <span class="alert-icon" aria-hidden="true">~</span>
+          <h3>Flood Alert</h3>
+          <p>Water levels may rise in low-lying areas. Prepare go-bags and avoid crossing flooded roads.</p>
+          <strong>Alert Level: Moderate</strong>
+        </article>
+
+        <article class="info-card alert-card typhoon fade-in">
+          <span class="alert-icon" aria-hidden="true">T</span>
+          <h3>Typhoon Warning</h3>
+          <p>Secure roofs, windows, and outdoor items. Follow official advisories before traveling.</p>
+          <strong>Signal: Monitoring</strong>
+        </article>
+
+        <article class="info-card alert-card quake fade-in">
+          <span class="alert-icon" aria-hidden="true">E</span>
+          <h3>Earthquake Reminder</h3>
+          <p>Practice duck, cover, and hold. Know the nearest open evacuation area in your purok.</p>
+          <strong>Status: Preparedness</strong>
+        </article>
+      </div>
+    </section>
+
+    <!-- Public awareness and propaganda section -->
+    <section id="awareness" class="section section-light">
+      <div class="section-heading fade-in">
+        <p class="eyebrow">Public Awareness</p>
+        <h2>Information Campaigns</h2>
+        <p>Barangay reminders for a safer, healthier, and cleaner community.</p>
+      </div>
+
+      <div class="poster-grid">
+        <article class="poster-card fade-in">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='380' viewBox='0 0 600 380'%3E%3Crect width='600' height='380' fill='%23b91c1c'/%3E%3Ccircle cx='480' cy='80' r='58' fill='%23facc15'/%3E%3Cpath d='M120 245h360v32H120zM120 296h260v22H120z' fill='%23fff'/%3E%3Ctext x='48' y='100' font-family='Arial' font-size='44' font-weight='700' fill='white'%3EANTI-DRUG%3C/text%3E%3Ctext x='48' y='150' font-family='Arial' font-size='28' fill='white'%3ECAMPAIGN%3C/text%3E%3C/svg%3E" alt="Anti-drug campaign poster placeholder">
+          <div>
+            <h3>Anti-Drug Campaign</h3>
+            <p>Report illegal drug activity and support youth programs.</p>
+          </div>
+        </article>
+
+        <article class="poster-card fade-in">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='380' viewBox='0 0 600 380'%3E%3Crect width='600' height='380' fill='%231d4ed8'/%3E%3Ccircle cx='132' cy='120' r='64' fill='%23facc15'/%3E%3Cpath d='M70 270c95-72 170-72 250 0s154 71 210 0v110H70z' fill='%23ffffff'/%3E%3Ctext x='210' y='112' font-family='Arial' font-size='36' font-weight='700' fill='white'%3ECLEAN%3C/text%3E%3Ctext x='210' y='156' font-family='Arial' font-size='36' font-weight='700' fill='white'%3EENVIRONMENT%3C/text%3E%3C/svg%3E" alt="Clean environment poster placeholder">
+          <div>
+            <h3>Clean Environment</h3>
+            <p>Segregate waste and keep drainage areas clear.</p>
+          </div>
+        </article>
+
+        <article class="poster-card fade-in">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='380' viewBox='0 0 600 380'%3E%3Crect width='600' height='380' fill='%23facc15'/%3E%3Cpath d='M80 250h440v82H80z' fill='%23b91c1c'/%3E%3Cpath d='M118 250l182-150 182 150z' fill='%231d4ed8'/%3E%3Ctext x='70' y='72' font-family='Arial' font-size='34' font-weight='700' fill='%23111827'%3EDISASTER READY%3C/text%3E%3C/svg%3E" alt="Disaster preparedness poster placeholder">
+          <div>
+            <h3>Disaster Preparedness</h3>
+            <p>Prepare emergency kits and family evacuation plans.</p>
+          </div>
+        </article>
+
+        <article class="poster-card fade-in">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='380' viewBox='0 0 600 380'%3E%3Crect width='600' height='380' fill='%23ffffff'/%3E%3Crect x='52' y='52' width='496' height='276' rx='18' fill='%231d4ed8'/%3E%3Cpath d='M275 118h50v55h55v50h-55v55h-50v-55h-55v-50h55z' fill='%23facc15'/%3E%3Ctext x='90' y='90' font-family='Arial' font-size='28' font-weight='700' fill='white'%3EHEALTH AWARENESS%3C/text%3E%3C/svg%3E" alt="Health awareness poster placeholder">
+          <div>
+            <h3>Health Awareness</h3>
+            <p>Practice hygiene and visit the health center when needed.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact section -->
+    <section id="contact" class="section contact-section">
+      <div class="section-heading fade-in">
+        <p class="eyebrow">Reach Us</p>
+        <h2>Contact Us</h2>
+        <p>Send a message to the barangay office for reports, requests, and public concerns.</p>
+      </div>
+
+      <div class="contact-layout">
+        <form class="contact-form fade-in">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your full name" required>
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message here" required></textarea>
+
+          <button class="btn btn-primary" type="submit">Send Message</button>
+        </form>
+
+        <aside class="contact-details fade-in">
+          <h3>Barangay Office</h3>
+          <p><strong>Location:</strong> Barangay Hall, Main Road, Your City</p>
+          <p><strong>Phone:</strong> 0912 345 6789</p>
+          <p><strong>Email:</strong> barangay.office@example.com</p>
+          <p><strong>Office Hours:</strong> Monday to Friday, 8:00 AM - 5:00 PM</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- Emergency popup modal -->
+  <div class="modal" id="emergencyModal" aria-hidden="true" role="dialog" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-content">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close emergency form">x</button>
+      <h2 id="modalTitle">Report Emergency</h2>
+      <p>For life-threatening emergencies, call the nearest hotline immediately.</p>
+      <form class="emergency-form">
+        <label for="emergencyType">Emergency Type</label>
+        <select id="emergencyType" required>
+          <option value="">Select emergency type</option>
+          <option>Medical Emergency</option>
+          <option>Fire Incident</option>
+          <option>Crime or Safety Concern</option>
+          <option>Flood or Disaster Concern</option>
+        </select>
+
+        <label for="emergencyLocation">Location</label>
+        <input id="emergencyLocation" type="text" placeholder="Street, purok, or landmark" required>
+
+        <label for="emergencyDetails">Details</label>
+        <textarea id="emergencyDetails" rows="4" placeholder="Briefly describe what happened" required></textarea>
+
+        <button class="btn btn-emergency" type="submit">Submit Emergency Report</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>&copy; 2026 Barangay Website. All rights reserved.</p>
+    <div class="social-links" aria-label="Social media links">
+      <a href="#" aria-label="Facebook">Facebook</a>
+      <a href="#" aria-label="Twitter">Twitter</a>
+      <a href="#" aria-label="YouTube">YouTube</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
